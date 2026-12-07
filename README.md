@@ -1,6 +1,8 @@
 # Smart Dustbin using Arduino
 
 An automatic smart dustbin that detects nearby objects using an ultrasonic sensor and opens its lid using a servo motor.
+## Picture of the working model
+![Smart Dustbin](Dustbin%20pic.jpeg)
 
 ## Components Used
 - Arduino
